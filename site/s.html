@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Sitesi Yapım Stüdyosu</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="s.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><i class="fas fa-code"></i> WebStudio</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="#" class="nav-link">Ana Sayfa</a>
+                <a href="#" class="nav-link">Özellikler</a>
+                <a href="#" class="nav-link">Şablonlar</a>
+                <a href="#" class="nav-link">İletişim</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Left Content Area -->
+        <div class="left-content">
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="title-line">Web Sitesi</span>
+                        <span class="title-line highlight">Yapım Stüdyosu</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Sağ paneldeki araçları kullanarak kendi web sitenizi tasarlayın. 
+                        Renkleri değiştirin, öğeleri ekleyin ve gerçek zamanlı önizleme yapın.
+                    </p>
+                    
+                    <!-- Search Bar -->
+                    <div class="search-container">
+                        <div class="search-bar">
+                            <i class="fas fa-search search-icon"></i>
+                            <input type="text" placeholder="Şablon ara, renk ara, özellik ara..." id="searchInput">
+                            <button class="search-btn">Ara</button>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button class="primary-btn" id="startDesignBtn">
+                            <i class="fas fa-paint-brush"></i>
+                            Tasarlamaya Başla
+                        </button>
+                        <button class="secondary-btn" id="viewTemplatesBtn">
+                            <i class="fas fa-th-large"></i>
+                            Şablonları Gör
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- byWima Showcase Section -->
+            <section class="showcase-section">
+                <div class="showcase-header">
+                    <h2 class="showcase-title">byWima Ailesine Katılanlar ve Eserleri</h2>
+                    <p class="showcase-subtitle">Platformumuzu kullanarak harika web siteleri oluşturan yetenekli tasarımcılar ve şirketler</p>
+                </div>
+
+                <div class="showcase-container">
+                    <!-- Navigation Arrows -->
+                    <button class="showcase-nav prev" id="showcasePrev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="showcase-nav next" id="showcaseNext">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <!-- Showcase Slider -->
+                    <div class="showcase-slider" id="showcaseSlider">
+                        <!-- Showcase Item 1 -->
+                        <div class="showcase-item active" data-index="0">
+                            <div class="showcase-website">
+                                <div class="website-mockup">
+                                    <div class="mockup-header">
+                                        <div class="mockup-dots">
+                                            <span></span><span></span><span></span>
+                                        </div>
+                                        <div class="mockup-url">modernrestaurant.com</div>
+                                    </div>
+                                    <div class="mockup-content">
+                                        <div class="mockup-hero" style="background: linear-gradient(135deg, #ff6b6b, #ffa726);">
+                                            <h3>Modern Restaurant</h3>
+                                            <p>Lezzetli yemekler, modern atmosfer</p>
+                                            <div class="mockup-btn">Rezervasyon Yap</div>
+                                        </div>
+                                        <div class="mockup-features">
+                                            <div class="mockup-feature">🍽️ Menü</div>
+                                            <div class="mockup-feature">📍 Konum</div>
+                                            <div class="mockup-feature">⭐ Yorumlar</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="showcase-creator">
+                                <div class="creator-avatar">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiByeD0iNTAiIGZpbGw9IiNmZjZiNmIiLz4KPHN2ZyB4PSIyNSIgeT0iMjUiIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNEMxNCA1LjEgMTMuMSA2IDEyIDZDMTAuOSA2IDEwIDUuMSAxMCA0QzEwIDIuOSAxMC45IDIgMTIgMlpNMjEgOVYyMkgxOVYxNkgxM1YyMkgxMVY5QzExIDguNDUgMTEuNDUgOCAxMiA4SDE4QzE4LjU1IDggMTkgOC40NSAxOSA5WiIvPgo8L3N2Zz4KPC9zdmc+" alt="Ahmet Yılmaz">
+                                </div>
+                                <div class="creator-info">
+                                    <h4>Ahmet Yılmaz</h4>
+                                    <p>UI/UX Designer</p>
+                                    <div class="creator-company">
+                                        <i class="fas fa-building"></i>
+                                        <span>Creative Digital Agency</span>
+                                    </div>
+                                    <div class="creator-stats">
+                                        <span><i class="fas fa-star"></i> 4.9</span>
+                                        <span><i class="fas fa-project-diagram"></i> 23 Proje</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Showcase Item 2 -->
+                        <div class="showcase-item" data-index="1">
+                            <div class="showcase-website">
+                                <div class="website-mockup">
+                                    <div class="mockup-header">
+                                        <div class="mockup-dots">
+                                            <span></span><span></span><span></span>
+                                        </div>
+                                        <div class="mockup-url">techstartup.io</div>
+                                    </div>
+                                    <div class="mockup-content">
+                                        <div class="mockup-hero" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                                            <h3>Tech Startup</h3>
+                                            <p>Geleceğin teknolojisi bugün</p>
+                                            <div class="mockup-btn">Keşfet</div>
+                                        </div>
+                                        <div class="mockup-features">
+                                            <div class="mockup-feature">🚀 Ürünler</div>
+                                            <div class="mockup-feature">💡 Çözümler</div>
+                                            <div class="mockup-feature">📈 Analitik</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="showcase-creator">
+                                <div class="creator-avatar">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiByeD0iNTAiIGZpbGw9IiM2NjdlZWEiLz4KPHN2ZyB4PSIyNSIgeT0iMjUiIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNEMxNCA1LjEgMTMuMSA2IDEyIDZDMTAuOSA2IDEwIDUuMSAxMCA0QzEwIDIuOSAxMC45IDIgMTIgMlpNMjEgOVYyMkgxOVYxNkgxM1YyMkgxMVY5QzExIDguNDUgMTEuNDUgOCAxMiA4SDE4QzE4LjU1IDggMTkgOC40NSAxOSA5WiIvPgo8L3N2Zz4KPC9zdmc+" alt="Zeynep Kaya">
+                                </div>
+                                <div class="creator-info">
+                                    <h4>Zeynep Kaya</h4>
+                                    <p>Frontend Developer</p>
+                                    <div class="creator-company">
+                                        <i class="fas fa-building"></i>
+                                        <span>TechVision Solutions</span>
+                                    </div>
+                                    <div class="creator-stats">
+                                        <span><i class="fas fa-star"></i> 4.8</span>
+                                        <span><i class="fas fa-project-diagram"></i> 31 Proje</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Showcase Item 3 -->
+                        <div class="showcase-item" data-index="2">
+                            <div class="showcase-website">
+                                <div class="website-mockup">
+                                    <div class="mockup-header">
+                                        <div class="mockup-dots">
+                                            <span></span><span></span><span></span>
+                                        </div>
+                                        <div class="mockup-url">fashionboutique.com</div>
+                                    </div>
+                                    <div class="mockup-content">
+                                        <div class="mockup-hero" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                                            <h3>Fashion Boutique</h3>
+                                            <p>Tarzınızı yansıtan koleksiyonlar</p>
+                                            <div class="mockup-btn">Alışverişe Başla</div>
+                                        </div>
+                                        <div class="mockup-features">
+                                            <div class="mockup-feature">👗 Koleksiyon</div>
+                                            <div class="mockup-feature">🛍️ Sepet</div>
+                                            <div class="mockup-feature">💳 Ödeme</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="showcase-creator">
+                                <div class="creator-avatar">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiByeD0iNTAiIGZpbGw9IiNmMDkzZmIiLz4KPHN2ZyB4PSIyNSIgeT0iMjUiIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNEMxNCA1LjEgMTMuMSA2IDEyIDZDMTAuOSA2IDEwIDUuMSAxMCA0QzEwIDIuOSAxMC45IDIgMTIgMlpNMjEgOVYyMkgxOVYxNkgxM1YyMkgxMVY5QzExIDguNDUgMTEuNDUgOCAxMiA4SDE4QzE4LjU1IDggMTkgOC40NSAxOSA5WiIvPgo8L3N2Zz4KPC9zdmc+" alt="Mehmet Demir">
+                                </div>
+                                <div class="creator-info">
+                                    <h4>Mehmet Demir</h4>
+                                    <p>Full Stack Developer</p>
+                                    <div class="creator-company">
+                                        <i class="fas fa-building"></i>
+                                        <span>Fashion Tech Co.</span>
+                                    </div>
+                                    <div class="creator-stats">
+                                        <span><i class="fas fa-star"></i> 4.9</span>
+                                        <span><i class="fas fa-project-diagram"></i> 18 Proje</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Showcase Item 4 -->
+                        <div class="showcase-item" data-index="3">
+                            <div class="showcase-website">
+                                <div class="website-mockup">
+                                    <div class="mockup-header">
+                                        <div class="mockup-dots">
+                                            <span></span><span></span><span></span>
+                                        </div>
+                                        <div class="mockup-url">healthclinic.com</div>
+                                    </div>
+                                    <div class="mockup-content">
+                                        <div class="mockup-hero" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                                            <h3>Health Clinic</h3>
+                                            <p>Sağlığınız bizim önceliğimiz</p>
+                                            <div class="mockup-btn">Randevu Al</div>
+                                        </div>
+                                        <div class="mockup-features">
+                                            <div class="mockup-feature">🏥 Hizmetler</div>
+                                            <div class="mockup-feature">👨‍⚕️ Doktorlar</div>
+                                            <div class="mockup-feature">📅 Randevu</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="showcase-creator">
+                                <div class="creator-avatar">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxMDAiIGhlaWdodD0iMTAwIiByeD0iNTAiIGZpbGw9IiM0ZmFjZmUiLz4KPHN2ZyB4PSIyNSIgeT0iMjUiIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJ3aGl0ZSI+CjxwYXRoIGQ9Ik0xMiAyQzEzLjEgMiAxNCAyLjkgMTQgNEMxNCA1LjEgMTMuMSA2IDEyIDZDMTAuOSA2IDEwIDUuMSAxMCA0QzEwIDIuOSAxMC45IDIgMTIgMlpNMjEgOVYyMkgxOVYxNkgxM1YyMkgxMVY5QzExIDguNDUgMTEuNDUgOCAxMiA4SDE4QzE4LjU1IDggMTkgOC40NSAxOSA5WiIvPgo8L3N2Zz4KPC9zdmc+" alt="Ayşe Özkan">
+                                </div>
+                                <div class="creator-info">
+                                    <h4>Ayşe Özkan</h4>
+                                    <p>Web Designer</p>
+                                    <div class="creator-company">
+                                        <i class="fas fa-building"></i>
+                                        <span>HealthTech Digital</span>
+                                    </div>
+                                    <div class="creator-stats">
+                                        <span><i class="fas fa-star"></i> 5.0</span>
+                                        <span><i class="fas fa-project-diagram"></i> 27 Proje</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Showcase Indicators -->
+                    <div class="showcase-indicators">
+                        <span class="indicator active" data-index="0"></span>
+                        <span class="indicator" data-index="1"></span>
+                        <span class="indicator" data-index="2"></span>
+                        <span class="indicator" data-index="3"></span>
+                    </div>
+                </div>
+
+                <!-- Auto-play Controls -->
+                <div class="showcase-controls">
+                    <button class="control-btn" id="playPauseBtn">
+                        <i class="fas fa-pause"></i>
+                        <span>Duraklat</span>
+                    </button>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="right-panel">
+            <div class="panel-header">
+                <h3><i class="fas fa-tools"></i> Tasarım Araçları</h3>
+                <button class="panel-toggle" id="panelToggle">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <!-- Website Preview -->
+            <div class="preview-section">
+                <h4>Önizleme</h4>
+                <div class="website-preview" id="websitePreview">
+                    <div class="preview-header" id="previewHeader">
+                        <div class="preview-logo">Logo</div>
+                        <div class="preview-nav">
+                            <span>Ana Sayfa</span>
+                            <span>Hakkımızda</span>
+                            <span>İletişim</span>
+                        </div>
+                    </div>
+                    <div class="preview-content">
+                        <h2>Başlık</h2>
+                        <p>Bu bir örnek içeriktir. Renkleri değiştirerek nasıl göründüğünü görebilirsiniz.</p>
+                        <div class="preview-button">Buton</div>
+                    </div>
+                    <div class="preview-footer" id="previewFooter">
+                        <p>© 2024 Web Sitesi</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Color Palette -->
+            <div class="color-palette-section">
+                <h4>Renk Paleti</h4>
+                <div class="color-palette">
+                    <div class="color-item active" data-color="#3b82f6" style="background: #3b82f6;" title="Mavi"></div>
+                    <div class="color-item" data-color="#ef4444" style="background: #ef4444;" title="Kırmızı"></div>
+                    <div class="color-item" data-color="#10b981" style="background: #10b981;" title="Yeşil"></div>
+                    <div class="color-item" data-color="#f59e0b" style="background: #f59e0b;" title="Turuncu"></div>
+                    <div class="color-item" data-color="#8b5cf6" style="background: #8b5cf6;" title="Mor"></div>
+                    <div class="color-item" data-color="#ec4899" style="background: #ec4899;" title="Pembe"></div>
+                    <div class="color-item" data-color="#06b6d4" style="background: #06b6d4;" title="Cyan"></div>
+                    <div class="color-item" data-color="#84cc16" style="background: #84cc16;" title="Lime"></div>
+                </div>
+            </div>
+
+            <!-- Website Building Icons -->
+            <div class="building-icons-section">
+                <h4>Web Sitesi Öğeleri</h4>
+                <div class="building-icons">
+                    <div class="icon-item" data-element="header" title="Header Ekle">
+                        <i class="fas fa-heading"></i>
+                        <span>Header</span>
+                    </div>
+                    <div class="icon-item" data-element="text" title="Metin Ekle">
+                        <i class="fas fa-font"></i>
+                        <span>Metin</span>
+                    </div>
+                    <div class="icon-item" data-element="image" title="Resim Ekle">
+                        <i class="fas fa-image"></i>
+                        <span>Resim</span>
+                    </div>
+                    <div class="icon-item" data-element="button" title="Buton Ekle">
+                        <i class="fas fa-mouse-pointer"></i>
+                        <span>Buton</span>
+                    </div>
+                    <div class="icon-item" data-element="nav" title="Navigasyon Ekle">
+                        <i class="fas fa-bars"></i>
+                        <span>Menü</span>
+                    </div>
+                    <div class="icon-item" data-element="footer" title="Footer Ekle">
+                        <i class="fas fa-window-minimize"></i>
+                        <span>Footer</span>
+                    </div>
+                    <div class="icon-item" data-element="form" title="Form Ekle">
+                        <i class="fas fa-wpforms"></i>
+                        <span>Form</span>
+                    </div>
+                    <div class="icon-item" data-element="gallery" title="Galeri Ekle">
+                        <i class="fas fa-th"></i>
+                        <span>Galeri</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="quick-actions-section">
+                <h4>Hızlı İşlemler</h4>
+                <div class="quick-actions">
+                    <button class="quick-btn" id="resetBtn">
+                        <i class="fas fa-undo"></i>
+                        Sıfırla
+                    </button>
+                    <button class="quick-btn" id="saveBtn">
+                        <i class="fas fa-save"></i>
+                        Kaydet
+                    </button>
+                    <button class="quick-btn" id="exportBtn">
+                        <i class="fas fa-download"></i>
+                        İndir
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>WebStudio</h4>
+                <p>Kolay web sitesi tasarım aracı</p>
+            </div>
+            <div class="footer-section">
+                <h4>Özellikler</h4>
+                <ul>
+                    <li><a href="#">Renk Paleti</a></li>
+                    <li><a href="#">Canlı Önizleme</a></li>
+                    <li><a href="#">Responsive Tasarım</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Destek</h4>
+                <ul>
+                    <li><a href="#">Yardım Merkezi</a></li>
+                    <li><a href="#">Video Eğitimler</a></li>
+                    <li><a href="#">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Sosyal Medya</h4>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 WebStudio. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <script src="s.js"></script>
+</body>
+</html>
